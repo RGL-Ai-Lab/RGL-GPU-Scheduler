@@ -1,0 +1,18 @@
+{
+  "heads": [
+    {
+      "source": "a",
+      "id": "1",
+      "created": 90,
+      "model": "large"
+    },
+    {
+      "source": "b",
+      "id": "2",
+      "created": 94,
+      "model": "small"
+    }
+  ],
+  "resident": "small",
+  "now": 100
+}
